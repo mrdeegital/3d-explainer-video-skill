@@ -1,0 +1,19 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+out/
+qa/
+*.mp4
+*.mov
+*.wav
+
+# Python / TTS temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.env
+.env.*

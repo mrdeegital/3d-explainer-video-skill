@@ -1,0 +1,12 @@
+{
+  "name": "3d-product-explainer",
+  "displayName": "3D Product Explainer Studio",
+  "version": "1.0.0",
+  "description": "End-to-end 9:16 vertical 3D educational explainer production skill and starter kit for Remotion, React Three Fiber, deterministic PBR materials, offline studio HDRI lighting, and natural conversational TTS voice-over.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a 9:16 3D cutaway explainer video showing how an object works from history to mechanism",
+    "Model a sculpted 3D hardware cutaway with deterministic PBR textures and offline studio HDRI lighting",
+    "Generate a conversational Indonesian voice-over script with natural pacing and TikTok Safe-Zone captions"
+  ]
+}

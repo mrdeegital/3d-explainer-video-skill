@@ -1,0 +1,41 @@
+{
+  "name": "3d-explainer-starter",
+  "version": "1.0.0",
+  "description": "Clean 9:16 vertical 3D educational explainer starter template (Remotion + React Three Fiber + Three.js + Offline CC0 Studio HDRI)",
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "9.2.0",
+    "@remotion/cli": "4.0.543",
+    "@remotion/media": "4.0.543",
+    "@remotion/three": "4.0.543",
+    "@remotion/zod-types": "4.0.543",
+    "mediabunny": "1.64.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.543",
+    "three": "0.178.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.543",
+    "@types/react": "19.3.0",
+    "@types/three": "0.170.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc",
+    "still:hero": "remotion still Demo3DExplainer qa/s01_hero.png --frame=45",
+    "still:cutaway": "remotion still Demo3DExplainer qa/s02_cutaway.png --frame=195",
+    "render:demo": "remotion render Demo3DExplainer out/demo-3d-explainer.mp4 --codec=h264 --crf=18 --concurrency=4"
+  }
+}
